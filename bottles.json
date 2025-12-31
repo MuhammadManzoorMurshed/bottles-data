@@ -1,0 +1,57 @@
+[
+    {
+        "id": 1,
+        "name": "Fresh Water Bottle",
+        "brand": "AquaPure",
+        "capacity_ml": 500,
+        "material": "Plastic",
+        "price_bdt": 120,
+        "stock": 150,
+        "isReusable": true,
+        "imageUrl": "https://example.com/images/bottle-plastic-500ml.png"
+    },
+    {
+        "id": 2,
+        "name": "Steel Sports Bottle",
+        "brand": "HydroMax",
+        "capacity_ml": 750,
+        "material": "Stainless Steel",
+        "price_bdt": 450,
+        "stock": 80,
+        "isReusable": true,
+        "imageUrl": "https://example.com/images/bottle-steel-750ml.png"
+    },
+    {
+        "id": 3,
+        "name": "Glass Drinking Bottle",
+        "brand": "EcoSip",
+        "capacity_ml": 600,
+        "material": "Glass",
+        "price_bdt": 380,
+        "stock": 45,
+        "isReusable": true,
+        "imageUrl": "https://example.com/images/bottle-glass-600ml.png"
+    },
+    {
+        "id": 4,
+        "name": "Kids Water Bottle",
+        "brand": "TinyDrop",
+        "capacity_ml": 400,
+        "material": "Plastic",
+        "price_bdt": 200,
+        "stock": 120,
+        "isReusable": true,
+        "imageUrl": "https://example.com/images/bottle-kids-400ml.png"
+    },
+    {
+        "id": 5,
+        "name": "Disposable Water Bottle",
+        "brand": "ClearFlow",
+        "capacity_ml": 1000,
+        "material": "Plastic",
+        "price_bdt": 40,
+        "stock": 500,
+        "isReusable": false,
+        "imageUrl": "https://example.com/images/bottle-disposable-1l.png"
+    }
+]
